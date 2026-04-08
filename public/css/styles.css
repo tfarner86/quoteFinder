@@ -1,0 +1,119 @@
+/* ------------------------------
+   GLOBAL PAGE BACKGROUND
+--------------------------------*/
+body {
+    /* background: url('/images/parchment-bg.jpg') center/cover fixed; */
+    font-family: "Georgia", serif;
+    color: #3b2f2f;
+    padding-bottom: 50px;
+}
+
+/* Optional vignette overlay */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    background: radial-gradient(circle, rgba(0,0,0,0) 60%, rgba(0,0,0,0.35) 100%);
+    z-index: -1;
+}
+
+/* ------------------------------
+   HEADINGS (script style)
+--------------------------------*/
+h1, h2, h3 {
+    font-family: "Cinzel Decorative", serif;
+    text-align: center;
+    margin-top: 20px;
+    color: #4a2e0f;
+    text-shadow: 1px 1px 2px #e8d9b5;
+}
+
+/* ------------------------------
+   FORMS ON INDEX PAGE
+--------------------------------*/
+form {
+    background: rgba(255, 248, 230, 0.85);
+    border: 2px solid #d4c29c;
+    padding: 20px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(80, 60, 40, 0.3);
+}
+
+form button {
+    background-color: #7a5c3e;
+    border: none;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 6px;
+}
+
+form button:hover {
+    background-color: #5a422d;
+}
+
+/* ------------------------------
+   QUOTE CARDS (results page)
+--------------------------------*/
+.quote-card {
+    background: rgba(255, 248, 230, 0.92);
+    border: 2px solid #d4c29c;
+    padding: 20px;
+    margin: 20px auto;
+    width: 70%;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(80, 60, 40, 0.35);
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+/* Author link styling */
+.quote-card a {
+    color: #6b3e1e;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 1px dashed #6b3e1e;
+}
+
+.quote-card a:hover {
+    color: #3b1f0f;
+    border-bottom-style: solid;
+}
+
+/* ------------------------------
+   MODAL STYLING
+--------------------------------*/
+.modal-content {
+    background: rgba(255, 248, 230, 0.95);
+    border: 2px solid #d4c29c;
+    box-shadow: 0 0 15px rgba(80, 60, 40, 0.4);
+}
+
+#authorInfo img {
+    border: 3px solid #d4c29c;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.return-btn {
+    display: inline-block;
+    background: rgba(255, 248, 230, 0.9);
+    border: 2px solid #d4c29c;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-family: "Cinzel Decorative", serif;
+    color: #4a2e0f;
+    text-decoration: none;
+    font-size: 1.1rem;
+    box-shadow: 0 0 8px rgba(80, 60, 40, 0.3);
+    transition: 0.2s ease-in-out;
+}
+
+.return-btn:hover {
+    background: rgba(255, 240, 210, 1);
+    color: #3b1f0f;
+    box-shadow: 0 0 12px rgba(80, 60, 40, 0.45);
+}
